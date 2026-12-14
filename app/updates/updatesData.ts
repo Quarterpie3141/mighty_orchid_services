@@ -71,20 +71,8 @@ export const updates: UpdateItem[] = [
 				text: "We have marked International Day of People With Disability in the Pilbara since 2024, at Tambrey Pavilion and then at the Red Earth Arts Precinct in Karratha. This year was our first in Perth, at Ellersdale Park Clubrooms in Warwick, hosted with With Grace Support.",
 			},
 			{
-				type: "image" as const,
-				src: "/event-assets/idpwd2026/idpwd-2026.jpg",
-				alt: "Guests seated in the main hall at Ellersdale Park Clubrooms",
-				caption: "The main hall at Ellersdale Park Clubrooms, Warwick",
-			},
-			{
 				type: "paragraph" as const,
 				text: "We were nervous about it. You book a venue, you send the invitations, and then you spend the morning wondering whether anyone will walk through the door. People walked through the door. They stayed, they talked to each other, and some of them were still talking long after the official part had finished.",
-			},
-			{
-				type: "image" as const,
-				src: "/event-assets/idpwd2026/idpwd-2026-sensory-stall.jpg",
-				alt: "Guests trying the sensory activities at the With Grace Support stall",
-				caption: "Trying out the sensory activities at the With Grace Support stall",
 			},
 			{
 				type: "paragraph" as const,
