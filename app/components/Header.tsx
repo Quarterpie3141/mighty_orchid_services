@@ -59,6 +59,7 @@ export default function Header() {
 		["About us", "/#values"],
 		["Our Team", "/#team"],
 		["Referrals", "/referrals/#"],
+		["Updates", "/updates"],
 	];
 
 	// Items within the "More" dropdown
