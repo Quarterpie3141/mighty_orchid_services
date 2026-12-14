@@ -56,9 +56,9 @@ export const updates: UpdateItem[] = [
 		seoTitle: "Our First IDPwD Event in Perth | Mighty Orchid Services",
 		seoDescription:
 			"Ginger Houghton Knights of the Down Syndrome WA Advisory Network on being valued, being included and being a leader, at our first International Day of People With Disability event in Perth.",
-		image: "/event-assets/idpwd2026/idpwd-2026.jpg",
+		image: "/event-assets/idpwd2026/idpwd-2026-group.jpg",
 		imageAlt:
-			"Guests seated in the main hall at Ellersdale Park Clubrooms for our IDPwD event",
+			"Mighty Orchid Services and With Grace Support team with guests at our IDPwD event in Perth",
 		excerpt:
 			"Ginger Houghton Knights on being valued, being included and being a leader, at our first IDPwD event in Perth.",
 		relatedEvent: {
@@ -71,8 +71,20 @@ export const updates: UpdateItem[] = [
 				text: "We have marked International Day of People With Disability in the Pilbara since 2024, at Tambrey Pavilion and then at the Red Earth Arts Precinct in Karratha. This year was our first in Perth, at Ellersdale Park Clubrooms in Warwick, hosted with With Grace Support.",
 			},
 			{
+				type: "image" as const,
+				src: "/event-assets/idpwd2026/idpwd-2026.jpg",
+				alt: "Guests seated in the main hall at Ellersdale Park Clubrooms",
+				caption: "The main hall at Ellersdale Park Clubrooms, Warwick",
+			},
+			{
 				type: "paragraph" as const,
 				text: "We were nervous about it. You book a venue, you send the invitations, and then you spend the morning wondering whether anyone will walk through the door. People walked through the door. They stayed, they talked to each other, and some of them were still talking long after the official part had finished.",
+			},
+			{
+				type: "image" as const,
+				src: "/event-assets/idpwd2026/idpwd-2026-sensory-stall.jpg",
+				alt: "Guests trying the sensory activities at the With Grace Support stall",
+				caption: "Trying out the sensory activities at the With Grace Support stall",
 			},
 			{
 				type: "paragraph" as const,
