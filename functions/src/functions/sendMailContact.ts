@@ -10,6 +10,15 @@ export const sendMailContact = functions.https.onRequest(
 			const message = request.body?.message;
 			const phoneNumber = request.body?.phone;
 			const name = request.body?.name;
+			const enquiryType = request.body?.enquiryType;
+			const enquiryLabels: Record<string, string> = {
+				enquiry: "Enquiry",
+				careers: "Careers",
+				supplier: "Supplier",
+			};
+			const enquiryLabel =
+				typeof enquiryType === "string" ? enquiryLabels[enquiryType] : undefined;
+			const subjectTag = enquiryLabel ? `[${enquiryLabel}] ` : "";
 			// A submission with no message did not come from our form: the form
 			// requires a message before it will send. Name, email and phone stay
 			// optional, so people can still give feedback anonymously.
@@ -62,7 +71,7 @@ export const sendMailContact = functions.https.onRequest(
 										Name: "Recipient",
 									},
 								],
-								Subject: `New Inquiry from ${displayName} ${now.getDate()}/${now.getMonth() + 1}`,
+								Subject: `${subjectTag}New Inquiry from ${displayName} ${now.getDate()}/${now.getMonth() + 1}`,
 								HTMLPart: `
                             <!DOCTYPE html>
                             <html>
@@ -119,7 +128,8 @@ export const sendMailContact = functions.https.onRequest(
                                         <p>You have received a new inquiry from <strong>${displayName}</strong>.</p>
                                         <p>
                                             Contact email: <strong>${displayEmail}</strong><br>
-                                            Phone Number: <strong>${displayPhone}</strong>
+                                        Phone Number: <strong>${displayPhone}</strong><br>
+                                        Enquiry type: <strong>${enquiryLabel ?? "Not specified"}</strong>
                                         </p>
                                         <br>
                                         <p>Message:</p>
