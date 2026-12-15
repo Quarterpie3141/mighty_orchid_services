@@ -11,6 +11,7 @@ export default function ContactForm() {
 	const [name, setName] = useState("");
 	const [message, setMessage] = useState("");
 	const [phone, setPhone] = useState("");
+	const [enquiryType, setEnquiryType] = useState("");
 
 	const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
 		event.preventDefault();
@@ -19,7 +20,7 @@ export default function ContactForm() {
 		setFormSuccess(false);
 
 		// Client-side validation
-		if (!name || !email || !message) {
+		if (!enquiryType || !name || !email || !message) {
 			setFormError("Please fill in all required fields.");
 			setFormWaiting(false);
 			return;
@@ -32,6 +33,7 @@ export default function ContactForm() {
 				message,
 				phone: phone || "Not provided",
 				name,
+				enquiryType,
 			};
 
 			// Send data to the server
@@ -58,6 +60,7 @@ export default function ContactForm() {
 				setName("");
 				setMessage("");
 				setPhone("");
+				setEnquiryType("");
 			} else {
 				// Server responded with an error
 				setFormError(
@@ -346,6 +349,35 @@ export default function ContactForm() {
 					<div className="w-full lg:w-1/2 px-4">
 						<div className="px-4 py-8 md:p-10 bg-coolGray-50 rounded-md">
 							<form className="pb-2" id="Contact-Form" onSubmit={handleSubmit}>
+							<div className="mb-6">
+									<label
+										className="pl-2 block mb-2 text-coolGray-800 font-medium leading-6"
+										htmlFor="enquiry-type"
+									>
+										What is your enquiry about?*
+									</label>
+									<select
+										className="w-full py-2 px-3 border border-coolGray-200 rounded-lg shadow-md text-coolGray-500 leading-6 bg-white focus:outline-none focus:ring-2 focus:ring-mto-orange focus:ring-opacity-50"
+										id="enquiry-type"
+										name="enquiryType"
+										value={enquiryType}
+										onChange={(e) => setEnquiryType(e.target.value)}
+									>
+										<option value="">Please choose one</option>
+										<option value="enquiry">Question about our services</option>
+										<option value="careers">Job enquiry</option>
+										<option value="supplier">Business or supplier offer</option>
+									</select>
+									{enquiryType === "careers" && (
+										<p className="mt-2 pl-2 text-sm text-coolGray-600">
+											Looking for work with us? Please apply through our{" "}
+											<a href="/careers" className="text-mto-orange font-medium underline">
+												Careers page
+											</a>
+											.
+										</p>
+									)}
+								</div>
 								<div className="mb-6">
 									<div className="mb-6">
 										<label
