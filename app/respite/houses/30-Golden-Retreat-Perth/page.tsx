@@ -25,13 +25,13 @@ export default function Home() {
 					<div className="flex m-auto w-fit md:flex-row flex-col">
 						<div className="p-16 max-w-4xl">
 							<h1 className="mb-4 text-3xl md:text-4xl leading-tight font-bold text-mto-blue">
-								30 Golden Retreat, Perth
+								Respite House in Bullsbrook, Perth: Now Open for Applications
 							</h1>
 							<h1 className="text-xl">
-								Welcome to 30 Golden Retreat, Perth. A warm and welcoming home
-								designed with comfort, accessibility, and independence in mind.
-								Located in a quiet Perth neighbourhood, this property offers a
-								relaxed setting for participants.
+Welcome to 30 Golden Retreat, our NDIS respite and short term accommodation (STA) home 
+								in Bullsbrook, Perth. It's designed with comfort, accessibility and independence in mind, 
+								in a quiet neighbourhood with a relaxed setting for participants. This home is now open for 
+								applications.
 								<br />
 								<br />
 								The home features accessible interiors, spacious living areas,
@@ -52,7 +52,7 @@ export default function Home() {
 							<img
 								src="https://cdn.mtos.com.au/images/respite-houses/30-golden-retreat-perth/IMG_1.jpeg"
 								className=" max-h-[600px] w-auto rounded-3xl m-8"
-								alt=""
+								alt="NDIS respite house at 30 Golden Retreat, Bullsbrook, Perth"
 							/>
 						</div>
 					</div>
