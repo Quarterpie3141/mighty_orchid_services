@@ -69,8 +69,15 @@ export default function Home() {
 						<HouseCard
 							image="https://cdn.mtos.com.au/images/respite-houses/30-golden-retreat-perth/cover.jpeg"
 							name="Golden Retreat Perth"
+							badge="Open for applications"
 							address="30 Golden Retreat Perth"
 							link="/respite/houses/30-Golden-Retreat-Perth"
+						/>
+						<HouseCard
+							image="https://cdn.mtos.com.au/images/respite-houses/26-lawson-street-south-hedland/cover.jpeg"
+							name="Lawson Street South Hedland"
+							address="26 Lawson Street South Hedland"
+							link="/respite/houses/26-Lawson-Street-South-Hedland"
 						/>
 					</div>
 				</div>
