@@ -17,7 +17,9 @@ export const sendMailContact = functions.https.onRequest(
 				supplier: "Supplier",
 			};
 			const enquiryLabel =
-				typeof enquiryType === "string" ? enquiryLabels[enquiryType] : undefined;
+				typeof enquiryType === "string"
+					? enquiryLabels[enquiryType]
+					: undefined;
 			const subjectTag = enquiryLabel ? `[${enquiryLabel}] ` : "";
 			// A submission with no message did not come from our form: the form
 			// requires a message before it will send. Name, email and phone stay
