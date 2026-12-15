@@ -21,12 +21,12 @@ const HouseCard: React.FC<HouseCardProps> = ({
 					src={image}
 					alt="House"
 					className="object-cover h-full w-full rounded-xl mb-6"
-					{badge && (
+				/>
+				{badge && (
 					<span className="absolute top-3 left-3 bg-mto-orange text-white text-xs font-bold uppercase tracking-wide px-3 py-1.5 rounded-md shadow-md">
 						{badge}
 					</span>
 				)}
-				/>
 			</div>
 			<div className="border-none px-6 pb-6 text-left">
 				<p className="text-white tracking-normal leading-relaxed font-semibold text-lg my-4">
