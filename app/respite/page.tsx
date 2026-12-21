@@ -1,6 +1,7 @@
 "use client";
 import { Footer, Header } from "../components";
 import HouseCard from "./components/HouseCard";
+import { coverUrl, houses } from "./data/houses";
 
 export default function Home() {
 	return (
@@ -48,37 +49,16 @@ export default function Home() {
 
 				<div className=" bg-mto-blue-100 w-11/12 m-auto h-auto rounded-[4rem]">
 					<div className=" flex m-auto w-5/6 pt-28 flex-wrap relative">
-						<HouseCard
-							image="https://cdn.mtos.com.au/images/respite-houses/10-grant-street-bulgarra/cover.jpeg"
-							name="Grant Street Bulgarra"
-							address="10 Grant Street Bulgarra"
-							link="/respite/houses/10-Grant-Street-Bulgarra"
-						/>
-						<HouseCard
-							image="https://cdn.mtos.com.au/images/respite-houses/7a-jennifer-court-pegscreek/cover.jpeg"
-							name="Jennifer Court Pegscreek"
-							address="7A Jennifer Court Pegscreek"
-							link="/respite/houses/7a-Jennifer-Court-Pegscreek"
-						/>
-						<HouseCard
-							image="https://cdn.mtos.com.au/images/respite-houses/39E-delambre-drive-nickol/cover.jpeg"
-							name="Delambre Drive Nickol"
-							address="39E Delambre Drive Nickol"
-							link="/respite/houses/39E-Delambre-Drive-Nickol"
-						/>
-						<HouseCard
-							image="https://cdn.mtos.com.au/images/respite-houses/30-golden-retreat-perth/cover.jpeg"
-							name="Golden Retreat Perth"
-							badge="Open for applications"
-							address="30 Golden Retreat Perth"
-							link="/respite/houses/30-Golden-Retreat-Perth"
-						/>
-						<HouseCard
-							image="https://cdn.mtos.com.au/images/respite-houses/26-lawson-street-south-hedland/cover.jpeg"
-							name="Lawson Street South Hedland"
-							address="26 Lawson Street South Hedland"
-							link="/respite/houses/26-Lawson-Street-South-Hedland"
-						/>
+						{houses.map((house) => (
+							<HouseCard
+								key={house.slug}
+								image={coverUrl(house)}
+								name={house.name}
+								badge={house.badge}
+								address={house.address}
+								link={`/respite/houses/${house.slug}`}
+							/>
+						))}
 					</div>
 				</div>
 			</section>
