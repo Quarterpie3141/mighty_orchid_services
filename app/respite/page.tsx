@@ -39,9 +39,9 @@ export default function Home() {
 						</div>
 						<div className="w-5/6 max-w-[50rem] md:min-w-[20rem] min-w-[10rem]">
 							<img
-								src="https://cdn.mtos.com.au/images/respite-houses/respite-hero.jpg"
+								src="https://cdn.mtos.com.au/images/respite-houses/39E-delambre-drive-nickol/IMG_2.jpeg"
 								className=" h-auto w-auto rounded-3xl m-8"
-								alt="Participant cooking with a support worker in a respite home kitchen"
+								alt="Kitchen in an MTOS respite house in Nickol, Karratha"
 							/>
 						</div>
 					</div>
